@@ -1,0 +1,80 @@
+# =============================================
+# NEXUS AI SUITE — requirements.txt
+# Zero Cost Architecture | Python 3.11+
+# =============================================
+
+# --- Core Framework ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# --- Frontend ---
+streamlit==1.35.0
+streamlit-authenticator==0.3.3
+streamlit-option-menu==0.3.13
+
+# --- Database ---
+sqlalchemy==2.0.30
+pysqlcipher3==1.2.0        # SQLCipher AES-256 (requires libsqlcipher-dev)
+alembic==1.13.1
+
+# --- AI / LLM ---
+groq==0.9.0                # Groq API (Llama-3, Mixtral) - FREE tier
+litellm==1.40.0            # Model-agnostic LLM interface
+crewai==0.28.0             # Multi-agent framework (Academic Agent)
+pydantic-ai==0.0.13        # Type-safe AI output (Video Editor Agent)
+
+# --- Local LLM (CPU) ---
+llama-cpp-python==0.2.77   # GGUF model runner
+ipex-llm==2.1.0            # Intel acceleration (optional, UHD 620)
+
+# --- PDF Processing ---
+pikepdf==8.15.1            # PDF decrypt/read
+pdfplumber==0.11.1         # PDF table extraction
+camelot-py[cv]==0.11.0     # Advanced table extraction
+
+# --- Document Generation ---
+python-docx==1.1.2         # DOCX export
+reportlab==4.2.0           # PDF generation
+markdown==3.6              # Markdown processing
+
+# --- Finance & Market Data ---
+pandas==2.2.2
+pandas-ta==0.3.14b0        # Technical indicators (RSI, MACD, Bollinger)
+pycoingecko==3.1.0         # CoinGecko crypto API
+finnhub-python==2.4.20     # Finnhub stocks/forex API
+fear-and-greed==0.2.1      # CNN Fear & Greed Index
+feedparser==6.0.11         # RSS news aggregator
+
+# --- Image Processing ---
+Pillow==10.3.0
+requests==2.32.3
+httpx==0.27.0              # Async HTTP for API calls
+
+# --- Video Processing ---
+moviepy==1.0.3             # Video assembly (fallback)
+ffmpeg-python==0.2.0       # FFmpeg Python bindings
+pydub==0.25.1              # Audio processing
+edge-tts==6.1.9            # Microsoft Edge TTS (FREE)
+faster-whisper==1.0.3      # Speech-to-text CPU (int8)
+
+# --- Security ---
+bcrypt==4.1.3
+cryptography==42.0.8
+bleach==6.1.0              # HTML sanitizer / anti-injection
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# --- Scheduling ---
+apscheduler==3.10.4
+
+# --- Config & Logging ---
+pydantic-settings==2.3.4
+python-dotenv==1.0.1
+loguru==0.7.2
+
+# --- Utilities ---
+aiofiles==23.2.1
+tqdm==4.66.4
+pytz==2024.1
+numpy==1.26.4
